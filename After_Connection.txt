@@ -1,0 +1,32 @@
+MySQL Connection Successful के बाद क्या करें:
+=============================================
+
+1. Connection Save करें:
+   - "OK" button दबाएं
+   - Connection home screen पर दिख जाएगा
+
+2. Database में Connect करें:
+   - Connection पर double-click करें
+   - Password enter करें (अगर required हो)
+   - MySQL Workbench खुल जाएगा
+
+3. Database Create करें:
+   - Query tab में type करें:
+     CREATE DATABASE shows_movies;
+     USE shows_movies;
+   - Execute करें (Ctrl + Shift + Enter)
+
+4. Netflix Dataset Import करें:
+   - CSV files को tables में import करना होगा
+   - Table Data Import Wizard का use करेंगे
+
+5. SQL Queries Run करें:
+   - Netflix_SQL_Analysis.sql file के queries run करेंगे
+
+Next Steps Ready:
+================
+✅ MySQL Service: Running
+✅ Connection Method: Ready
+⏳ Database Creation: Next
+⏳ Data Import: After connection
+⏳ Query Execution: Final step

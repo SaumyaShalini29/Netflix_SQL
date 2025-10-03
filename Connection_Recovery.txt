@@ -1,0 +1,45 @@
+MySQL Workbench Connection Recovery
+===================================
+
+अगर Connection दिख नहीं रहा:
+============================
+
+Option 1: Home Tab पर जाएं
+--------------------------
+1. MySQL Workbench में "Home" tab click करें
+2. "MySQL Connections" section देखें
+3. "Netflix_XAMPP" connection ढूंढें
+4. अगर दिख रहा है तो double-click करें
+
+Option 2: नया Connection बनाएं
+------------------------------
+1. Home screen पर "+" button click करें
+2. Connection details फिर से भरें:
+   - Connection Name: Netflix_DB
+   - Hostname: localhost
+   - Port: 3306
+   - Username: root
+   - Password: empty
+3. इस बार "OK" button जरूर दबाएं save करने के लिए
+
+Option 3: Direct Connect
+-----------------------
+1. Menu bar में "Database" → "Connect to Database"
+2. Connection details भरें
+3. "OK" click करें
+
+Connection Successfully बनने के बाद:
+===================================
+✅ MySQL Workbench में connected view दिखेगा
+✅ Left sidebar में "Schemas" section दिखेगा  
+✅ Query tab available होगा
+✅ अब database create कर सकते हैं
+
+Next Step - Database Create करें:
+=================================
+Query tab में type करें:
+
+CREATE DATABASE shows_movies;
+USE shows_movies;
+
+फिर Execute करें (Ctrl + Shift + Enter)

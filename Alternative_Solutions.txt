@@ -1,0 +1,48 @@
+MySQL Connection Alternatives
+=============================
+
+Option 1: XAMPP (Recommended)
+=============================
+1. XAMPP download करें (https://www.apachefriends.org)
+2. Install करें
+3. XAMPP Control Panel खोलें
+4. MySQL "Start" button दबाएं
+5. MySQL Workbench में connection:
+   - Hostname: localhost या 127.0.0.1
+   - Port: 3306
+   - Username: root
+   - Password: (empty)
+
+Option 2: MySQL Workbench Local Instance
+========================================
+1. MySQL Workbench खोलें
+2. "Local instance MySQL80" ढूंढें (अगर available है)
+3. उस पर click करें
+4. Direct connection हो जाएगा
+
+Option 3: Portable MySQL
+========================
+1. MySQL portable version download करें
+2. Extract करें
+3. Direct run करें
+
+Option 4: Cloud Database (Temporary)
+====================================
+1. MySQL online sandbox use करें
+2. db4free.net जैसी free services
+3. Netflix data upload करें
+
+सबसे आसान: XAMPP
+================
+- Easy installation
+- No configuration needed  
+- phpMyAdmin included
+- MySQL Workbench compatible
+
+Next Steps:
+==========
+1. XAMPP install करें
+2. MySQL start करें XAMPP से
+3. MySQL Workbench में connect करें
+4. Database create करें
+5. Netflix data import करें

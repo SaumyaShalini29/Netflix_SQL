@@ -1,0 +1,44 @@
+XAMPP MySQL Connection Details
+===============================
+
+✅ XAMPP MySQL Status: Running (Green)
+
+Connection Settings:
+===================
+Connection Name: Netflix_XAMPP
+Connection Method: Standard (TCP/IP)
+Hostname: localhost
+Port: 3306
+Username: root
+Password: (empty - कुछ न भरें)
+
+Step-by-Step Connection Process:
+==============================
+1. MySQL Workbench में "+" button click करें
+2. Connection Name: Netflix_XAMPP
+3. Hostname: localhost  
+4. Port: 3306
+5. Username: root
+6. Password: Empty (कुछ न लिखें)
+7. "Test Connection" button click करें
+8. ✅ "Successfully made the MySQL connection" message आना चाहिए
+9. "OK" button दबाएं connection save करने के लिए
+
+Connection Successful होने के बाद:
+=================================
+1. Connection पर double-click करें
+2. MySQL Workbench database view खुल जाएगा
+3. Query tab में database create करेंगे:
+   
+   CREATE DATABASE shows_movies;
+   USE shows_movies;
+
+4. Execute करें (Ctrl + Shift + Enter)
+
+Ready for Next Steps:
+====================
+✅ XAMPP MySQL: Running
+⏳ Workbench Connection: In Progress  
+⏳ Database Creation: Next
+⏳ Netflix Data Import: After DB creation
+⏳ SQL Queries: Final step

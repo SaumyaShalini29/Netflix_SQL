@@ -1,0 +1,57 @@
+Netflix Dataset Import Steps
+============================
+
+✅ Files Extracted:
+- C:\Users\saumya\Downloads\credits.csv
+- C:\Users\saumya\Downloads\titles.csv
+
+Import Process:
+==============
+
+Method 1: Table Data Import Wizard (Recommended)
+-----------------------------------------------
+1. MySQL Workbench में tables create करने के बाद
+2. Left panel में "shows_movies" database को expand करें
+3. "Tables" section देखें
+4. "titles" table पर right-click करें
+5. "Table Data Import Wizard" select करें
+6. File path: C:\Users\saumya\Downloads\titles.csv
+7. Wizard के steps follow करें:
+   - Import to Existing Table: titles
+   - Column mapping check करें
+   - Import करें
+
+8. Same process "credits" table के लिए भी करें
+
+Method 2: LOAD DATA INFILE Command
+---------------------------------
+MySQL Workbench में run करें:
+
+-- For titles table
+LOAD DATA INFILE 'C:/Users/saumya/Downloads/titles.csv'
+INTO TABLE titles
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+-- For credits table
+LOAD DATA INFILE 'C:/Users/saumya/Downloads/credits.csv'
+INTO TABLE credits
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+After Import Verification:
+=========================
+SELECT COUNT(*) FROM titles;
+SELECT COUNT(*) FROM credits;
+SELECT * FROM titles LIMIT 5;
+SELECT * FROM credits LIMIT 5;
+
+Next Steps:
+==========
+1. Tables create करें (पहले)
+2. Data import करें
+3. Netflix SQL Analysis queries run करें

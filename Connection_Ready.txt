@@ -1,0 +1,34 @@
+MySQL Workbench Connection Settings
+==================================
+
+✅ MySQL Service: Running
+
+Connection Details:
+==================
+Connection Name: Netflix_Analysis
+Connection Method: Standard (TCP/IP)
+Hostname: localhost
+Port: 3306
+Username: root
+Password: [आपका MySQL installation password]
+
+Steps:
+======
+1. MySQL Workbench खोलें
+2. "+" icon पर click करें (MySQL Connections के पास)
+3. ऊपरवाले details भरें
+4. "Test Connection" पर click करें
+5. Password enter करें
+6. "Successfully made the MySQL connection" message देखें
+7. "OK" करें connection save करने के लिए
+
+Connection बनने के बाद:
+=======================
+1. Connection पर double-click करें
+2. Password enter करें
+3. MySQL Workbench में connected हो जाएंगे
+4. अब database create कर सकते हैं:
+   CREATE DATABASE shows_movies;
+   USE shows_movies;
+
+अगला Step: Netflix Dataset Import करना

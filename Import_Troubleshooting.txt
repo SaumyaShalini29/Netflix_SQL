@@ -1,0 +1,43 @@
+Import Wizard Common Issues & Solutions
+=========================================
+
+Issue 1: "Table Data Import Wizard" option नहीं दिख रहा
+Solution: 
+- Table properly create हुआ है check करें
+- Database में connected हैं confirm करें
+- Left panel refresh करें (F5)
+
+Issue 2: CSV file choose नहीं हो रही
+Solution:
+- File path correct है: C:\Users\saumya\Downloads\titles.csv
+- File extracted properly है check करें
+- File permissions OK हैं
+
+Issue 3: Column mapping गलत
+Solution:
+- CSV file का first row headers होना चाहिए
+- Table structure match करना चाहिए
+- Manual mapping कर सकते हैं
+
+Issue 4: Import fail हो रहा
+Solution:
+- Data format issues check करें
+- Character encoding UTF-8 set करें
+- Large files के लिए timeout increase करें
+
+Quick Verification After Import:
+===============================
+SELECT COUNT(*) FROM titles;    -- Should show number of records imported
+SELECT COUNT(*) FROM credits;   -- Should show number of records imported
+
+SELECT * FROM titles LIMIT 5;   -- Show first 5 records
+SELECT * FROM credits LIMIT 5;  -- Show first 5 records
+
+Expected Results:
+================
+- titles table: ~5000-10000 records (Netflix movies/shows)
+- credits table: ~50000+ records (all actors/directors)
+
+Ready for SQL Analysis:
+======================
+अगर import successful हो जाए तो Netflix_SQL_Analysis.sql queries run कर सकेंगे!

@@ -1,0 +1,42 @@
+Netflix Dataset Import Verification
+===================================
+
+✅ Dataset Import Complete!
+
+Data Verification Commands:
+===========================
+
+1. Tables में कितने records हैं check करें:
+SELECT COUNT(*) FROM titles;
+SELECT COUNT(*) FROM credits;
+
+2. Sample data देखें:
+SELECT * FROM titles LIMIT 5;
+SELECT * FROM credits LIMIT 5;
+
+3. Data structure check करें:
+DESCRIBE titles;
+DESCRIBE credits;
+
+4. Data types और values check करें:
+SELECT DISTINCT type FROM titles;
+SELECT DISTINCT role FROM credits;
+
+Expected Results:
+================
+- titles table: 5000-15000 records (Netflix movies/shows)
+- credits table: 50000+ records (actors, directors)
+- type column: 'MOVIE', 'SHOW'
+- role column: 'actor', 'director'
+
+Netflix Analysis Ready:
+======================
+अब आप Netflix_SQL_Analysis.sql file की queries run कर सकते हैं!
+
+Popular Analysis Queries:
+========================
+1. Top 10 movies by IMDB score
+2. Most popular actors
+3. Genre analysis
+4. Year-wise content trends
+5. Country-wise content analysis

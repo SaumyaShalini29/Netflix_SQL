@@ -1,0 +1,38 @@
+Hostname: localhost vs 127.0.0.1
+====================================
+
+localhost vs 127.0.0.1 के फायदे:
+================================
+
+localhost:
+- DNS resolution की जरूरत
+- कभी-कभी slow हो सकता है
+- Windows host file पर depend करता है
+
+127.0.0.1:
+- Direct IP address
+- DNS lookup नहीं चाहिए
+- Faster connection
+- More reliable
+
+Updated Connection Details:
+==========================
+Connection Name: Netflix_Database
+Hostname: 127.0.0.1  ← बदल गया
+Port: 3306
+Username: root
+Password: (empty try करें पहले)
+
+Test करने के Steps:
+===================
+1. MySQL Workbench में connection create करें
+2. Hostname में 127.0.0.1 डालें
+3. बाकी details same रखें
+4. Password empty रखें
+5. "Test Connection" click करें
+6. अगर fail हो तो password में "root" try करें
+
+Common IP Addresses:
+===================
+127.0.0.1 = localhost = ::1 (IPv6)
+सभी same machine को refer करते हैं

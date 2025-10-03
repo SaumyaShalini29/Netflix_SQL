@@ -1,0 +1,42 @@
+MySQL Service Troubleshooting Guide
+====================================
+
+अगर MySQL Service start नहीं हो रही है, तो ये steps follow करें:
+
+OPTION 1: MySQL Installer का use करें
+-------------------------------------
+1. Start Menu में "MySQL Installer" search करें
+2. Open करें और "Reconfigure" option select करें
+3. MySQL Server को reconfigure करें
+
+OPTION 2: Manual Service Registration
+------------------------------------
+Administrator Command Prompt में run करें:
+
+cd "C:\Program Files\MySQL\MySQL Server 8.0\bin"
+mysqld --install MySQL80
+net start MySQL80
+
+OPTION 3: MySQL Workbench में Local Instance
+------------------------------------------
+1. MySQL Workbench open करें
+2. Local instance MySQL80 को start करने की कोशिश करें
+3. अगर नहीं दिख रहा तो "Startup/Shutdown" tab में जाएं
+
+OPTION 4: Event Viewer Check करें
+--------------------------------
+1. Windows Event Viewer खोलें
+2. Application logs check करें
+3. MySQL related errors देखें
+
+Common Issues:
+- Port 3306 already in use
+- Permission issues
+- Configuration file missing
+- Data directory not accessible
+
+Next Steps After Service Starts:
+1. MySQL Workbench में connection test करें
+2. Database create करें: CREATE DATABASE shows_movies;
+3. Netflix dataset import करें
+4. SQL queries run करें

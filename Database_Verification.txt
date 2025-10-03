@@ -1,0 +1,54 @@
+Database Creation Verification
+==============================
+
+अगर Database commands के बाद कुछ नहीं दिख रहा:
+=============================================
+
+Step 1: Database List देखें
+---------------------------
+Query tab में run करें:
+SHOW DATABASES;
+
+Expected Output:
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| mysql             |
+| performance_schema |
+| shows_movies      |  ← यह दिखना चाहिए
+| sys               |
++--------------------+
+
+Step 2: Current Database Check करें
+----------------------------------
+SELECT DATABASE();
+
+Expected Output:
+shows_movies  ← यह दिखना चाहिए
+
+Step 3: Left Panel Check करें
+-----------------------------
+MySQL Workbench के left side में:
+- "SCHEMAS" section में
+- "shows_movies" database दिखना चाहिए
+- अगर नहीं दिख रहा तो refresh करें (F5)
+
+Step 4: Tables देखें (अभी empty होगा)
+-----------------------------------
+SHOW TABLES;
+
+Expected Output:
+Empty set (0.00 sec)  ← यह normal है क्योंकि अभी tables नहीं बनाए
+
+Troubleshooting:
+===============
+अगर shows_movies database नहीं दिख रहा:
+1. Commands फिर से run करें
+2. Execute button (⚡) properly click करें
+3. Error messages check करें
+4. Left panel में refresh करें (F5)
+
+Next Step:
+=========
+Database confirm होने के बाद Netflix dataset import करेंगे

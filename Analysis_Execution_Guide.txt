@@ -1,0 +1,51 @@
+Netflix Analysis Results Guide
+=============================
+
+Query Execution Order:
+======================
+
+1. First run: USE shows_movies;
+
+2. Data Overview:
+   - Top/Bottom movies by IMDB
+   - Top/Bottom shows by IMDB
+   - Average scores comparison
+
+3. Time Analysis:
+   - Decade-wise content count
+   - Year-wise trends
+
+4. Content Analysis:
+   - Genre popularity
+   - Age certification patterns
+   - Runtime analysis
+
+5. People Analysis:
+   - Top actors and directors
+   - High-rated content contributors
+
+6. Advanced Analysis:
+   - Country-wise performance
+   - Seasonal content analysis
+   - Popular combinations
+
+Expected Insights:
+=================
+- Netflix content quality trends
+- Most successful actors/directors
+- Popular genres and time periods
+- Content distribution patterns
+- Rating correlations
+
+How to Execute:
+==============
+1. Select एक query या section
+2. Ctrl + Shift + Enter दबाएं
+3. Results grid में output देखें
+4. Next query पर जाएं
+
+Troubleshooting:
+===============
+- अगर error आए तो column names check करें
+- Data types verify करें
+- Join conditions confirm करें

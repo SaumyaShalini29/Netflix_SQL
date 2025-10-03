@@ -1,0 +1,45 @@
+MySQL Workbench Reconnection Steps
+===================================
+
+"Unconnected" Status Fix करें:
+==============================
+
+Method 1: Quick Reconnect
+-------------------------
+1. MySQL Workbench में Menu bar देखें
+2. "Database" menu click करें
+3. "Connect to Database" select करें
+4. Connection details भरें:
+   - Hostname: localhost
+   - Port: 3306
+   - Username: root
+   - Password: (empty)
+5. "OK" click करें
+
+Method 2: Home Screen से Connect
+-------------------------------
+1. "Home" tab पर जाएं
+2. "MySQL Connections" section में
+3. पहले बनाया गया connection ढूंढें
+4. Double-click करें connection पर
+5. Password पूछे तो empty रखें
+
+Method 3: Keyboard Shortcut
+--------------------------
+Ctrl + U press करें (Connect to Database)
+
+Connection Successful होने के बाद:
+=================================
+✅ "Connected" status दिखेगा
+✅ Left panel में schemas दिखेंगे
+✅ Query execute कर सकेंगे
+
+Test Connection:
+===============
+Reconnect के बाद test करें:
+SELECT 'Connected!' AS status;
+
+अगर फिर भी Unconnected दिखे:
+============================
+- XAMPP MySQL service running है check करें
+- XAMPP Control Panel में MySQL green होना चाहिए

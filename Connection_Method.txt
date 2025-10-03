@@ -1,0 +1,40 @@
+MySQL Workbench Connection Configuration
+=========================================
+
+Connection Name: Netflix_Database
+Connection Method: Standard (TCP/IP)
+Hostname: 127.0.0.1
+Port: 3306
+Username: root
+
+Password Options (ये सभी try करें):
+==================================
+1. Password field EMPTY रखें (सबसे पहले ये try करें)
+2. अगर empty काम न करे तो ये passwords try करें:
+   - root
+   - mysql  
+   - password
+   - admin
+   - Installation के समय जो password डाला था
+
+Step-by-Step Process:
+====================
+1. Connection Name में: Netflix_Database
+2. Hostname में: localhost
+3. Port में: 3306 (default)
+4. Username में: root
+5. Password: पहले empty try करें
+6. "Test Connection" button पर click करें
+7. अगर successful हो जाए तो "OK" करें
+8. अगर access denied आए तो अलग password try करें
+
+Connection Test Results:
+========================
+✅ Success: "Successfully made the MySQL connection"
+❌ Failed: "Access denied for user 'root'@'localhost'"
+
+अगर Access Denied आए तो:
+=========================
+- Password field में "root" type करें और test करें
+- या "mysql" type करें और test करें
+- या empty रखें और test करें

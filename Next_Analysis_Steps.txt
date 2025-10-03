@@ -1,0 +1,47 @@
+Netflix Data Analysis - Next Steps
+===================================
+
+✅ Total Records: 79 titles in database
+✅ Data Import: Successful
+
+Next Analysis Queries:
+=====================
+
+Query 1: Movies Count
+SELECT COUNT(*) as total_movies FROM titles WHERE type = 'MOVIE';
+
+Query 2: Shows Count  
+SELECT COUNT(*) as total_shows FROM titles WHERE type = 'SHOW';
+
+Query 3: Sample Data
+SELECT title, type, imdb_score FROM titles LIMIT 10;
+
+Query 4: Top Movies by IMDB Score
+SELECT title, type, imdb_score 
+FROM titles 
+WHERE type = 'MOVIE' 
+ORDER BY imdb_score DESC 
+LIMIT 10;
+
+Query 5: Top Shows by IMDB Score
+SELECT title, type, imdb_score 
+FROM titles 
+WHERE type = 'SHOW' 
+ORDER BY imdb_score DESC 
+LIMIT 10;
+
+Expected Distribution:
+=====================
+- Total: 79 titles
+- Movies: ~40-50 records
+- Shows: ~25-35 records
+- Mix of high and low IMDB scores
+
+Analysis Ready:
+==============
+With 79 Netflix titles, we can analyze:
+- Top rated content
+- Genre preferences  
+- Release year trends
+- IMDB vs TMDB scores
+- Content type distribution

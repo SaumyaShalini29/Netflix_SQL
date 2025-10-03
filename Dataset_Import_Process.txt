@@ -1,0 +1,52 @@
+Dataset Import from Downloads Folder
+===================================
+
+Files Location:
+==============
+✅ C:\Users\saumya\Downloads\titles.csv
+✅ C:\Users\saumya\Downloads\credits.csv
+
+Import Steps:
+============
+
+Step 1: Tables Create करना confirm करें
+--------------------------------------
+MySQL Workbench में check करें:
+SHOW TABLES;
+(titles और credits tables दिखने चाहिए)
+
+Step 2: Titles Dataset Import करें
+---------------------------------
+MySQL Workbench में:
+1. Left panel → SCHEMAS → shows_movies → Tables
+2. "titles" table पर RIGHT-CLICK करें
+3. "Table Data Import Wizard" select करें
+4. File path browse करें: C:\Users\saumya\Downloads\titles.csv
+5. Import settings:
+   - Import to Existing Table: titles
+   - Truncate table before import: ✅
+   - Field separator: , (comma)
+   - Line separator: \n
+6. Column mapping check करें
+7. "Start Import" click करें
+
+Step 3: Credits Dataset Import करें
+----------------------------------
+Same process repeat करें:
+1. "credits" table पर right-click
+2. Table Data Import Wizard
+3. File: C:\Users\saumya\Downloads\credits.csv
+4. Same settings
+5. Import करें
+
+Step 4: Import Verification
+--------------------------
+SELECT COUNT(*) FROM titles;
+SELECT COUNT(*) FROM credits;
+SELECT * FROM titles LIMIT 5;
+SELECT * FROM credits LIMIT 5;
+
+Expected Results:
+================
+- titles: ~8000-15000 records
+- credits: ~77000+ records

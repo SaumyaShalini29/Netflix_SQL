@@ -1,0 +1,40 @@
+MySQL Workbench Connection Reset
+=================================
+
+अगर Commands execute नहीं हो रहे:
+===============================
+
+Option 1: Connection Refresh करें
+--------------------------------
+1. Menu → Database → Refresh All
+2. या F5 press करें
+
+Option 2: New Query Tab
+----------------------
+1. File → New Query Tab (Ctrl + T)
+2. Fresh query tab में commands try करें
+
+Option 3: Reconnect
+------------------
+1. Menu → Database → Disconnect from Database
+2. फिर Database → Connect to Database
+3. Same connection details use करें
+
+Option 4: Visual Check
+---------------------
+MySQL Workbench screen में check करें:
+- Top में connection status दिख रहा?
+- Left panel में कुछ schemas दिख रहे?
+- Bottom में result area है?
+
+Quick Test Commands:
+==================
+1. SELECT NOW(); (current time)
+2. SELECT 1+1; (simple math)
+3. SHOW DATABASES; (database list)
+
+अगर ये basic commands भी काम नहीं कर रहे:
+========================================
+- Connection problem हो सकती है
+- MySQL Workbench restart करें
+- Fresh connection बनाएं

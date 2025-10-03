@@ -1,0 +1,52 @@
+MySQL Workbench Query Execution Guide
+=====================================
+
+अगर Commands Execute नहीं हो रहे:
+=================================
+
+Method 1: Proper Execution Steps
+-------------------------------
+1. Query tab में SQL command type करें:
+   SHOW DATABASES;
+
+2. Command को SELECT करें (highlight करें)
+
+3. Execute करने के तरीके:
+   - Ctrl + Shift + Enter
+   - या Execute button (⚡ lightning icon)
+   - या F9 key
+
+4. Result Grid में output देखें (नीचे में)
+
+Method 2: Single Command Execute
+-------------------------------
+1. पूरी line select करें: SHOW DATABASES;
+2. Right-click → "Execute Statement"
+3. या केवल cursor रखें line पर और Ctrl + Enter
+
+Method 3: Output Panel Check करें
+--------------------------------
+MySQL Workbench में निचले हिस्से में:
+- "Result Grid" tab देखें
+- "Output" tab भी check करें
+- Error messages या results यहाँ दिखते हैं
+
+Method 4: Manual Database Check
+------------------------------
+Left Panel में:
+1. "SCHEMAS" section
+2. Refresh button (🔄) click करें
+3. या F5 press करें
+
+Visual Guide:
+============
+Query Tab (ऊपर) → SQL Commands type करें
+Result Grid (नीचे) → Output/Results दिखते हैं
+Left Panel → Schemas/Databases list
+
+Common Issues:
+=============
+- Command highlight नहीं की
+- Wrong execute button
+- Output panel नहीं देखा
+- MySQL connection dropped

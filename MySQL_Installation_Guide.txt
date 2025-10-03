@@ -1,0 +1,14 @@
+﻿echo MySQL Server Installation Guide
+echo ================================
+echo 1. Download mysql-9.4.0-winx64.msi
+echo 2. Right-click and 'Run as Administrator'
+echo 3. Choose 'Typical' installation
+echo 4. Set root password (remember this!)
+echo 5. Configure as Windows Service
+echo 6. Test connection in MySQL Workbench
+echo.
+echo After installation, you can connect using:
+echo Host: localhost
+echo Port: 3306
+echo Username: root
+echo Password: [your password]

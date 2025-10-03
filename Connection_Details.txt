@@ -1,0 +1,25 @@
+MySQL Workbench Connection Settings
+=====================================
+
+Connection Name: Netflix_Database
+Connection Method: Standard (TCP/IP)
+Hostname: localhost
+Port: 3306
+Username: root
+Password: [आपका MySQL root password]
+
+Optional Settings:
+- Default Schema: shows_movies (बाद में set करेंगे)
+- SSL: Use SSL: No (local connection के लिए)
+
+Connection Steps:
+1. Connection Name में कोई भी name दें (जैसे: Netflix_Analysis)
+2. Hostname: localhost (क्योंकि local machine पर है)
+3. Port: 3306 (MySQL का default port)
+4. Username: root (MySQL installation के time बनाया गया)
+5. Password: Store in Keychain... पर click करके password enter करें
+
+Test Connection:
+- सभी details भरने के बाद "Test Connection" button पर click करें
+- अगर "Successfully made the MySQL connection" message आए तो OK
+- फिर "OK" button दबाएं connection save करने के लिए

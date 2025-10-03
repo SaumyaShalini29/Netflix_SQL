@@ -1,0 +1,76 @@
+MySQL Workbench - Multiple Queries Execute करने का तरीका
+=======================================================
+
+Problem: Ctrl+Shift+Enter से सभी queries एक साथ run हो जाती हैं
+Solution: Single Query Execute करने के methods
+
+Method 1: Single Line Execute (Recommended)
+------------------------------------------
+1. जो query run करनी है उस line पर cursor रखें
+2. Ctrl + Enter दबाएं (केवल current line execute होगी)
+3. या F9 key दबाएं
+
+Method 2: Query Selection Execute
+-------------------------------
+1. जो query run करनी है उसे SELECT/HIGHLIGHT करें
+2. Ctrl + Shift + Enter दबाएं
+3. केवल selected query execute होगी
+
+Method 3: Semicolon के साथ One by One
+-----------------------------------
+1. हर query के बाद semicolon (;) लगाएं
+2. एक query type करें, execute करें
+3. Result देखें, फिर next query type करें
+
+Method 4: Execution Control
+--------------------------
+MySQL Workbench में settings:
+1. Edit → Preferences → SQL Editor
+2. "Continue on SQL Script Error" uncheck करें
+3. "Stop SQL execution on first error" check करें
+
+Recommended Order for Table Creation:
+====================================
+
+Step 1: Database Use करें
+USE shows_movies;
+
+Step 2: First Table बनाएं
+CREATE TABLE titles (
+    id VARCHAR(50) PRIMARY KEY,
+    title VARCHAR(500),
+    type VARCHAR(20),
+    release_year INT,
+    imdb_score DECIMAL(3,1),
+    tmdb_score DECIMAL(3,1),
+    tmdb_popularity DECIMAL(10,2),
+    runtime INT,
+    genres TEXT,
+    production_countries TEXT,
+    age_certification VARCHAR(20),
+    seasons INT
+);
+
+Step 3: Verify First Table
+SHOW TABLES;
+
+Step 4: Second Table बनाएं
+CREATE TABLE credits (
+    id VARCHAR(50),
+    name VARCHAR(200),
+    character_name VARCHAR(300),
+    role VARCHAR(50),
+    INDEX idx_id (id),
+    INDEX idx_role (role)
+);
+
+Step 5: Final Verification
+SHOW TABLES;
+DESCRIBE titles;
+DESCRIBE credits;
+
+Best Practice:
+=============
+- एक-एक query run करें
+- हर query के बाद result check करें
+- Error आए तो fix करके आगे बढ़ें

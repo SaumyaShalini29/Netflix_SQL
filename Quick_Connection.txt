@@ -1,0 +1,36 @@
+Quick Database Connection Steps
+=================================
+
+MySQL Workbench में अभी करें:
+============================
+
+1. Menu Bar में जाएं
+2. "Database" menu click करें  
+3. "Connect to Database" select करें
+4. Connection dialog खुलेगा:
+   - Hostname: localhost
+   - Port: 3306
+   - Username: root
+   - Password: (empty)
+5. "OK" click करें
+
+या
+
+Keyboard Shortcut:
+==================
+Ctrl + U दबाएं (Connect to Database)
+
+Connection हो जाने के बाद:
+=========================
+1. Left panel में "SCHEMAS" दिखेगा
+2. Query tab available होगा
+3. अब database create करें:
+
+CREATE DATABASE shows_movies;
+USE shows_movies;
+
+Database create होने के बाद:
+============================
+1. Left panel में "shows_movies" schema दिखेगा
+2. Netflix dataset import करेंगे
+3. SQL queries run करेंगे

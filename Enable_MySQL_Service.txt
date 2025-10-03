@@ -1,0 +1,25 @@
+MySQL Service Enable करने का तरीका:
+==========================================
+
+Services Window में (जो पहले से खुली है):
+1. MySQL80 service को find करें
+2. Right-click करें MySQL80 पर
+3. "Properties" select करें
+4. "Startup type" को "Disabled" से "Automatic" में change करें
+5. "Apply" button दबाएं
+6. "Start" button दबाएं service को start करने के लिए
+7. "OK" करें
+
+अगर "Start" button grayed out है:
+1. पहले "Startup type" को "Manual" या "Automatic" set करें
+2. "Apply" करें
+3. फिर "Start" button available हो जाएगा
+
+Alternative Method - PowerShell Admin:
+sc config MySQL80 start= auto
+net start MySQL80
+
+या
+
+Set-Service -Name "MySQL80" -StartupType Automatic
+Start-Service -Name "MySQL80"

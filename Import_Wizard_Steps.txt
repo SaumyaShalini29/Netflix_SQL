@@ -1,0 +1,66 @@
+Table Data Import Wizard - Step by Step Guide
+==============================================
+
+Prerequisites:
+=============
+✅ Tables create हो गए हों (titles, credits)
+✅ CSV files extracted हो गए हों
+
+Step-by-Step Process:
+====================
+
+Step 1: MySQL Workbench में Database Expand करें
+-----------------------------------------------
+1. Left panel में "SCHEMAS" section देखें
+2. "shows_movies" database को expand करें (+ sign click करें)
+3. "Tables" folder को expand करें
+4. "titles" और "credits" tables दिखने चाहिए
+
+Step 2: Import Wizard खोलें
+--------------------------
+1. "titles" table पर RIGHT-CLICK करें
+2. Context menu में "Table Data Import Wizard" select करें
+3. Import Wizard dialog खुलेगा
+
+Step 3: File Selection
+---------------------
+1. "Browse" button click करें
+2. Navigate करें: C:\Users\saumya\Downloads\
+3. "titles.csv" file select करें
+4. "Open" click करें
+
+Step 4: Import Options
+---------------------
+1. Import to Existing Table: "titles" selected होना चाहिए
+2. Truncate table before import: ✅ (check करें)
+3. "Next" button click करें
+
+Step 5: Column Mapping
+---------------------
+1. CSV columns को table columns के साथ match करें
+2. Auto-mapping usually सही होती है
+3. Field names match कर रहे हैं check करें
+4. "Next" click करें
+
+Step 6: Import Execution
+-----------------------
+1. "Start Import" button click करें
+2. Progress bar दिखेगा
+3. Success message आने का wait करें
+4. "Finish" click करें
+
+Step 7: Repeat for Credits Table
+-------------------------------
+Same process "credits" table के लिए:
+1. "credits" table पर right-click
+2. Table Data Import Wizard
+3. credits.csv file select करें
+4. Same steps follow करें
+
+Alternative Method - Menu से Access:
+====================================
+1. MySQL Workbench Menu → Server → Data Import
+2. "Import from Self-Contained File" select करें
+3. CSV file choose करें
+4. Target schema: shows_movies
+5. Target table select करें

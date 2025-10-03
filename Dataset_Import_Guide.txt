@@ -1,0 +1,63 @@
+Netflix Dataset Import Guide
+============================
+
+✅ Database Created: shows_movies
+✅ Dataset Downloaded: Available
+
+Netflix Dataset Files Required:
+==============================
+मुख्य files जो चाहिए:
+1. titles.csv (Netflix shows/movies data)
+2. credits.csv (actors, directors data)
+
+Import Process Steps:
+====================
+
+Step 1: Dataset Location Find करें
+----------------------------------
+Dataset files कहाँ है? Common locations:
+- Downloads folder
+- Desktop
+- Extracted ZIP folder में
+
+Step 2: MySQL Workbench में Import करें
+--------------------------------------
+Method 1 - Table Data Import Wizard:
+1. MySQL Workbench में connected state में रहें
+2. Left panel में "shows_movies" database right-click करें
+3. "Table Data Import Wizard" select करें
+4. CSV file select करें (titles.csv)
+5. Table name: titles
+6. Column mapping configure करें
+7. Import करें
+
+Method 2 - Manual Table Creation:
+1. पहले table structure create करें
+2. फिर LOAD DATA INFILE command use करें
+
+Step 3: Tables Structure (SQL Analysis के अनुसार)
+===============================================
+
+titles table columns:
+- id
+- title
+- type (MOVIE/SHOW)
+- release_year
+- imdb_score
+- tmdb_score
+- tmdb_popularity
+- runtime
+- genres
+- production_countries
+- age_certification
+- seasons
+
+credits table columns:
+- id
+- name
+- character
+- role (actor/director)
+
+Next Action Required:
+====================
+बताएं कि dataset files कहाँ हैं तो मैं exact import steps दूंगा!

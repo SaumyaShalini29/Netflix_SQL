@@ -1,17 +1,30 @@
-# <p align="center">Netflix Shows and Movies Project</p>
-# <p align="center">![Pic](https://i.ibb.co/Q81WwRN/92399716.jpg)</p>
+# Netflix Shows and Movies SQL Analysis
 
-**Tools Used:** Excel, MySQL, Tableau
+![Netflix Analysis](https://i.ibb.co/Q81WwRN/92399716.jpg)
 
-[Datasets Used](https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies?select=titles.csv)
+## Project Overview
+This project analyzes Netflix shows and movies data using MySQL to generate business insights about content performance, ratings, and trends.
 
-[SQL Analysis (Code)](https://github.com/SharifAthar/Netflix-Shows-and-Movies-SQL/blob/main/Netflix_SQL_Analysis.sql)
+**Tools Used:** MySQL, MySQL Workbench, XAMPP, SQL
 
-[Netflix Dashboard - Tableau](https://public.tableau.com/app/profile/sharif.athar/viz/NetflixShowsMoviesDashboard/Dashboard1)
+[Original Dataset Source](https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies?select=titles.csv)
 
-- **Business Problem:** Netflix wants to gather useful insights on their shows and movies for their subscribers through their datasets. The issue is, they are working with too much data (approximately 82k rows of data combined) and are unsure how to effectively analyze and extract meaningful insights from it. They need a robust and scalable data analytics solution to handle the vast amount of data and uncover valuable patterns and trends.
+## Business Problem
+Netflix wants to gather useful insights on their shows and movies for their subscribers through their datasets. The challenge is working with large amounts of data (79+ titles in our analysis) and extracting meaningful insights to understand content performance, rating patterns, and viewer preferences.
 
-- **How I Plan On Solving the Problem:** In helping Netflix gather valuable insights from their extensive movies and shows dataset, I will be utilizing SQL and a data visualization tool like Tableau to extract relevant information, and conduct insightful analyses. By leveraging SQL's functions, I can uncover key metrics such as viewer ratings, popularity trends, genre preferences, and viewership patterns. Once the data has been extracted and prepared, I will leverage Tableau to present the findings. This will allow for interactive exploration of the data, enabling stakeholders at Netflix to gain actionable insights through visually appealing charts, graphs, and interactive visualizations. I plan on creating a dynamic dashboard in Tableau that enables users to delve into specific movie genres, viewer demographics, or geographical regions.
+## Solution Approach
+Using MySQL and SQL analysis to extract relevant information and conduct insightful analyses. By leveraging SQL's functions, we uncover key metrics such as:
+- Content ratings and popularity trends
+- Genre preferences and performance
+- Historical content patterns
+- Movies vs Shows comparison
+- Quality distribution analysis
+
+## Database Setup & Analysis Results
+- **Database Created:** shows_movies
+- **Tables:** titles (content info), credits (cast/crew)
+- **Analysis Scope:** 79 Netflix titles successfully analyzed
+- **Key Insights:** Top-rated content, distribution patterns, rating trends
 
 ## Questions I Wanted To Answer From the Dataset:
 

@@ -1,0 +1,43 @@
+XAMPP MySQL Start Instructions
+==============================
+
+Port 3306 अब free है। अब ये steps follow करें:
+
+1. XAMPP Control Panel खोलें
+2. MySQL row में "Start" button पर click करें
+3. Status "Running" दिखना चाहिए
+4. Green color में "Running" status आना चाहिए
+
+अगर फिर भी error आए तो:
+=======================
+
+Option 1: XAMPP Port Change करें
+--------------------------------
+1. XAMPP Control Panel में MySQL के सामने "Config" button
+2. "my.ini" select करें
+3. port=3306 को port=3307 change करें
+4. Save करें और MySQL restart करें
+
+Option 2: XAMPP Logs Check करें
+-------------------------------
+1. XAMPP Control Panel में "Logs" button click करें
+2. Error message देखें
+3. Specific error के according fix करें
+
+MySQL Start होने के बाद:
+========================
+1. MySQL Workbench खोलें
+2. New Connection:
+   - Hostname: localhost
+   - Port: 3306 (या जो port use कर रहे हैं)
+   - Username: root
+   - Password: (empty)
+3. Test Connection
+4. Database create करें
+
+Next Steps After Connection:
+===========================
+CREATE DATABASE shows_movies;
+USE shows_movies;
+
+Then import Netflix dataset!
